@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+*.pt
+runs/
+*.csv
+*.png
+*.jpg
+!README*.png
+venv/
+.ipynb_checkpoints/
